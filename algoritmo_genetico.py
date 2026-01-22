@@ -255,7 +255,7 @@ if __name__ == "__main__":
 
 #poda
 
-# PASO 6: poda
+
     poblacion = paso_6_poda( padres=poblacion, hijos=nueva_poblacion, optimizador=IA, P_max=P_max, maximize=Maximize)
 
     print("\nPoblación después de la poda:")
